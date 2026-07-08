@@ -1,0 +1,46 @@
+internal/enrichment/llm.go
+  s_4b81473be2baa4::t_f5dd09f32fb916 211,213-217
+  s_4b81473be2baa4::t_aaf2c9c3b1add4 21-25
+  s_4b81473be2baa4::t_c885d658344764 54-62
+internal/enrichment/trace_test.go
+  s_4b81473be2baa4::t_64a1880188b05c 1-191
+README.md
+  s_4b81473be2baa4::t_27a414dc2964df 262-268
+  s_4b81473be2baa4::t_f150879600810e 742-747
+internal/models/models.go
+  s_4b81473be2baa4::t_ccab0c805e26d4 531-548
+internal/langsmith/client.go
+  s_4b81473be2baa4::t_a0d36d1e8ab8af 1-251
+ARCHITECTURE.md
+  s_4b81473be2baa4::t_3bc7c9dadd020e 2179-2203
+  s_4b81473be2baa4::t_8dc6c4d066fe1c 2061
+cmd/trustabl/enrich.go
+  s_4b81473be2baa4::t_6f5600caebb81e 45-53
+  s_4b81473be2baa4::t_a06b546a95764c 17-25
+  s_4b81473be2baa4::t_2aca0ff82e97fb 11
+  s_4b81473be2baa4::t_3f8f66ca835664 73-76
+  s_4b81473be2baa4::t_a24a71b1032fab 107-126
+internal/enrichment/pipeline.go
+  s_4b81473be2baa4::t_097de60580b0c9 32-37,41-45
+  s_4b81473be2baa4::t_5eae38dc388bdf 46,280-319
+  s_4b81473be2baa4::t_2c23801e64bf95 175-183,185-187
+  s_4b81473be2baa4::t_913ed9a20df853 47
+internal/langsmith/client_test.go
+  s_4b81473be2baa4::t_efdf2d88738d86 1-187
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.10",
+  "base_commit_sha": "2415db599261ef8e8414fc3c0d5c407ebbdbf4a0",
+  "prompts": {},
+  "sessions": {
+    "s_4b81473be2baa4": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "302a7f5b-fd3e-4382-ab06-c8370d5ce1df",
+        "model": "claude-fable-5"
+      },
+      "human_author": "AL-DN <aldensahi50@gmail.com>"
+    }
+  }
+}
